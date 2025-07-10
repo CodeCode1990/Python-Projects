@@ -79,4 +79,27 @@ The final code uses a main game loop to alternate turns, checks for a win after 
 
 -----------
 
+# 📝 GitHub README Updates
+### What's New
+### 1. Board Orientation Updated:
+- row1, row2, row3: Track the underlying game state (numbers or X/O).
+- dow1, dow2, dow3: Display overlays for a cleaner, user-friendly board.
+### 2. Improved Display:
+- The display() function now shows only the game board, making the output uncluttered and easy to read.
+- Initial board positions and pattern are displayed at the start for player reference.
+### 3.Win Checking After Every Move:
+- The checking() function is called after each move to determine if there's a winner.
+- The game stops immediately when a win is detected. Previously both players had to complete their turns to declare the winner.
+
+# 🕹 Game-play  
+1. Review the board mapping:
+  - The board positions are displayed to match the numpad layout.
+2. Players take turns entering numbers (1-9):
+  - Only unused numbers are accepted.
+  - Player A is 'X', Player B is 'O'.
+3. The board updates after each move.
+4. The game announces a winner or a draw.
+
+-----------
+
 If you have any ideas for making it better or want to try adding new features, feel free to fork this project or send me suggestions!

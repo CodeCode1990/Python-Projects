@@ -65,7 +65,7 @@ The final code uses a main game loop to alternate turns, checks for a win after 
 
 ## How do you play it?
 1. Make sure you have Python 3 installed on your computer.
-2. Download this code or copy it into a file called `tic_tac_toe.py`.
+2. Download this code or copy it from a file called [tic_tac_toe_update(V-1.2).py](tic_tac_toe_update(V-1.2).py)
 3. Open your terminal or command prompt.
 4. Go to the folder where you saved the file.
 5. Run this command:
@@ -81,15 +81,19 @@ The final code uses a main game loop to alternate turns, checks for a win after 
 
 # 📝 GitHub README Updates
 ### What's New
-### 1. Board Orientation Updated:
+### 1. Board Orientation Updated (V.1.1) :
 - row1, row2, row3: Track the underlying game state (numbers or X/O).
 - dow1, dow2, dow3: Display overlays for a cleaner, user-friendly board.
-### 2. Improved Display:
+### 2. Improved Display (V.1.1) :
 - The display() function now shows only the game board, making the output uncluttered and easy to read.
 - Initial board positions and pattern are displayed at the start for player reference.
-### 3.Win Checking After Every Move:
+### 3. Win Checking After Every Move (V.1.1):
 - The checking() function is called after each move to determine if there's a winner.
 - The game stops immediately when a win is detected. Previously both players had to complete their turns to declare the winner.
+### 4. Replay Option: (V.1.2)
+- Play Again Prompt: After each game, players are asked if they want to play again, allowing for multiple consecutive games without restarting the script.
+
+After each game, players are asked if they want to play again, allowing for multiple consecutive games without restarting the script 
 
 # 🕹 Game-play  
 1. Review the board mapping:

@@ -1,28 +1,39 @@
 def play_again():
+     """
+    Main function to run and replay the Tic-Tac-Toe game.
+    This function initializes the game board, handles player turns,
+    checks for winners or draws, and allows players to replay the game.
+    """
     game_on = 'Y'    
     while game_on == 'Y':
         print(f'Good luck !')
         row3 = [1, 2, 3]
         row2 = [4, 5, 6]
-        row1 = [7, 8, 9]
+        row1 = [7, 8, 9]      # Initialize the board with positions 1-9, matching numpad layout
         print('Table Positions   Table Pattern')
         print(f"{row1[0]}|{row1[1]}|{row1[2]}                 _|_|_")
         print(f"{row2[0]}|{row2[1]}|{row2[2]}                 _|_|_")
         print(f"{row3[0]}|{row3[1]}|{row3[2]}                  | | ")
-        
-        # Changed the orientation of rows to match the keyboard
+       
         dow3 = [' ',' ',' ']
         dow2 = ['_','_','_']
-        dow1 = ['_','_','_']
-        # Changed the display board to overlay on the actual board with numbers
+        dow1 = ['_','_','_']    # Changed the display board to overlay on the actual board with numbers
         
         def display(): 
+            """
+            Prints the current state of the game board using overlay arrays.
+            """
             print(f"{dow1[0]}|{dow1[1]}|{dow1[2]}")
             print(f"{dow2[0]}|{dow2[1]}|{dow2[2]}")
             print(f"{dow3[0]}|{dow3[1]}|{dow3[2]}")
         # Display changed to remove the list as it looked too cluterred
         
         def checking():
+            """
+            Checks if either player has won the game.
+            Returns:
+                True if a player wins, otherwise False.
+            """
             checklist = [
                 [1,2,3],[4,5,6],[7,8,9],
                 [1,5,9],[1,4,7],[2,5,8],
@@ -39,14 +50,18 @@ def play_again():
                     print("B is winner")
                     return True
             return False
-        
-        # checking function moved up to check the winner after each move
+        # code_update_V.1.1: checking function moved up to check the winner after each move
         
         A = []
         B = []
+        # Lists to store moves of Player A and Player B
         
         def player_input():
-            
+            """
+            Handles input and move validation for both players.
+            Returns:
+                True if a player wins after their move, otherwise False.
+            """
             while True:
                 X = input("Player A choose a number for X: ")
                 if X.isdigit() == False:
@@ -110,6 +125,8 @@ def play_again():
             if (len(A) + len(B)) == 8:
                 print(f'Its a draw')
                 break
+         
+         # Prompt to play again
         game_on = input(f"Do you wish to play again? \n For Yes- 'Y'\n For No - 'N'").upper()
         while game_on not in ['Y', 'N']:
             game_on = input("Invalid input. Please enter 'Y' or 'N': ").upper()

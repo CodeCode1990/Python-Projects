@@ -68,7 +68,7 @@ The final code uses a main game loop to alternate turns, checks for a win after 
 2. Download this code or copy it from a file called [tic_tac_toe_update(V-1.2).py](tic_tac_toe_update(V-1.2).py)
 3. Open your terminal or command prompt.
 4. Go to the folder where you saved the file.
-5. Run this command:
+5. Run the file.
 6. Follow the instructions on the screen to play!
 
 ## What did I learn?
